@@ -1,0 +1,11 @@
+backend/target/
+frontend/node_modules/
+frontend/dist/
+*.jar
+*.log
+.env
+.env.*
+firebase-service-account.json
+uploads/
+.idea/
+.vscode/
